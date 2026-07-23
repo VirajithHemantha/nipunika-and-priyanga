@@ -84,10 +84,10 @@ export const Hero: React.FC = () => {
             <div className="flex flex-col items-center">
               {guestInfo.name && (
                 <div className="mb-4 sm:mb-6 animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-500">
-                  <span className="block text-sm sm:text-base font-sans uppercase tracking-[0.2em] text-brand-beige-deep/80 mb-2 font-medium">
+                  <span className="block text-sm sm:text-base font-sans uppercase tracking-[0.2em] text-stone-800 mb-2 font-medium">
                     We Cordially Invite
                   </span>
-                  <span className="block text-2xl sm:text-3xl font-display text-brand-beige-deep drop-shadow-sm">
+                  <span className="block text-2xl sm:text-3xl font-display text-stone-800 drop-shadow-sm">
                     Dear {guestInfo.prefix} {guestInfo.name}
                   </span>
                 </div>
